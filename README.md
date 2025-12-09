@@ -2,7 +2,9 @@
 
 `minDebian` — это скрипт для сборки собственного **Debian XFCE Live ISO** (ориентирован на запуск в VMware / BIOS/Legacy), с корректной работой загрузочного меню `isolinux`/`vesamenu.c32` и автоматическим поиском всех необходимых `COM32`-модулей.
 
-Скрипт решает автоматически копирует нужные файлы (`vesamenu.c32`, `libcom32.c32`, `libutil.c32`, `libmenu.c32`, `ldlinux.c32` и др.) в каталог `isolinux`.
+Скрипт автоматически копирует нужные файлы (`vesamenu.c32`, `libcom32.c32`, `libutil.c32`, `libmenu.c32`, `ldlinux.c32` и др.) в каталог `isolinux`.
+
+Готовые ISO-образы можно скачать на странице [Releases](https://github.com/urpok268/minDebian/releases).
 
 ---
 
